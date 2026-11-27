@@ -1,6 +1,6 @@
 # 🍫 Chocolate Sales & Shipment Analysis | Power BI Dashboard
 
-<img width="1317" height="777" alt="image" src="https://github.com/user-attachments/assets/f4a9dca9-8be9-4004-91be-e8fd44a68c75" />
+<img width="1552" height="865" alt="image" src="https://github.com/user-attachments/assets/4e0378c2-86a5-48c1-a629-79cbcf3f02e3" />
 
 
 ## 📌 Project Overview
